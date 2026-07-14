@@ -1,0 +1,68 @@
+# Laravel
+/node_modules
+/vendor
+.env
+.env.backup
+.env.*.php
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+.DS_Store
+.idea
+.vscode
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+.buildpath
+storage/logs/*
+!storage/logs/.gitkeep
+bootstrap/cache/*
+!bootstrap/cache/.gitkeep
+.vite
+public/hot
+
+# Testing
+.phpunit.result.cache
+coverage
+tests/coverage
+
+# Local environment
+.vagrant
+Vagrantfile
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NPM/Yarn
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Mix/Vite
+public/js
+public/css
+public/mix-manifest.json
+hot
+
+# Database
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.bak
+~*
